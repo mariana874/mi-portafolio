@@ -43,3 +43,4 @@ html { scroll-padding-top: 7rem; }
   padding: .8rem 8%;
 }
 .nav ul { flex-wrap: wrap; justify-content: center; gap: .3rem 1rem; }
+.codigo { margin-top: 1rem; }

@@ -28,7 +28,7 @@ function revisar(seccion, nombre, puntos, ok, pista) {
 }
 
 function leer(rel) {
-  try { return fs.readFileSync(path.join(RAIZ, rel), 'utf8'); } catch { return null; }
+  try { return fs.readFileSync(path.join(RAIZ, rel), 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n'); } catch { return null; }
 }
 
 function sh(cmd) {

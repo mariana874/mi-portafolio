@@ -26,7 +26,7 @@ a { color: var(--acento); }
 .tarjeta { background: var(--tarjeta); padding: 1.25rem; border-radius: 12px; }
 .tarjeta h3 { margin-bottom: .5rem; }
 .etiquetas { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin-top: .75rem; }
-.etiquetas li { font-size: .8rem; padding: .15rem .6rem; border-radius: 999px; background: rgba(240, 80, 50, .15); color: var(--acento); }
+.etiquetas li { font-size: .8rem; padding: .15rem .6rem; border-radius: 999px; background: rgba(240, 80, 50, .15); color: #ff9e8d; }
 .contacto { list-style: none; }
 .footer { text-align: center; padding: 2rem; color: var(--suave); font-size: .9rem; }
 

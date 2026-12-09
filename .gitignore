@@ -7,3 +7,7 @@ node_modules/
 # Archivos del sistema operativo
 .DS_Store
 Thumbs.db
+
+# Configuración local y copias de trabajo
+/config.local.json
+/respaldos/index-copia-vieja.html

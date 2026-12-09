@@ -44,3 +44,11 @@ html { scroll-padding-top: 7rem; }
 }
 .nav ul { flex-wrap: wrap; justify-content: center; gap: .3rem 1rem; }
 .codigo { margin-top: 1rem; }
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .nav { gap: .4rem; padding-inline: .75rem; }
+  .nav ul { width: 100%; gap: .25rem .6rem; }
+  .nav a { display: inline-block; padding-block: .25rem; }
+  .seccion { padding: 2rem 6%; }
+}

@@ -10,3 +10,7 @@
 ## Verificación
 
 Ejecuta `node verificar-plan.js` desde la carpeta del repositorio.
+
+## Corrección del contraste
+
+El texto de las etiquetas de tecnología pasó de una relación de contraste aproximada de 3,88:1 a 6,93:1 sobre el fondo de las tarjetas.

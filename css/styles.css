@@ -52,3 +52,15 @@ html { scroll-padding-top: 7rem; }
   .nav a { display: inline-block; padding-block: .25rem; }
   .seccion { padding: 2rem 6%; }
 }
+
+#copiar-enlace {
+  margin-top: 1rem;
+  padding: .5rem .8rem;
+  font: inherit;
+  cursor: pointer;
+  background: var(--tarjeta);
+  color: var(--texto);
+  border: 1px solid var(--suave);
+  border-radius: .4rem;
+}
+#estado-copia { overflow-wrap: anywhere; }

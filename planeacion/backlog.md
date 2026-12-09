@@ -25,7 +25,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que estoy en la parte de arriba, cuando hago clic en "Proyectos", entonces la página baja hasta la sección de proyectos.
 - [ ] Dado que hice scroll hasta el final, cuando miro la parte superior de la pantalla, entonces el menú sigue visible.
 
-**Issue:** #2
+**Issue:** #1
 
 ---
 
@@ -41,7 +41,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que estoy en la sección "Habilidades", cuando la leo, entonces las habilidades están agrupadas en "Frontend" y "Herramientas".
 - [ ] Dado que estoy en el menú, cuando hago clic en "Habilidades", entonces la página baja hasta esa sección.
 
-**Issue:** #3
+**Issue:** #2
 
 ---
 
@@ -57,7 +57,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que reviso el pie de página, cuando veo los enlaces, entonces encuentro el perfil de GitHub y el enlace a la sección Contacto.
 - [ ] Dado que hago clic en el enlace de GitHub, cuando se abre la página, entonces el perfil se abre en otra pestaña.
 
-**Issue:** #4
+**Issue:** #3
 
 ---
 
@@ -73,7 +73,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que veo el enlace al repositorio, cuando leo su texto, entonces encuentro las palabras "Ver código".
 - [ ] Dado que hago clic en "Ver código", cuando se abre el enlace, entonces el repositorio aparece en una pestaña nueva.
 
-**Issue:** #5
+**Issue:** #4
 
 ---
 
@@ -89,7 +89,7 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que abro el portafolio desde un celular, cuando leo el contenido, entonces puedo hacerlo sin necesidad de hacer zoom.
 - [ ] Dado que navego por el portafolio en una pantalla pequeña, cuando recorro la página, entonces no aparece desplazamiento horizontal.
 
-**Issue:** #6
+**Issue:** #5
 
 ---
 
@@ -105,4 +105,4 @@ Cuando crees el issue en GitHub, escribe su número en la línea **Issue:**
 - [ ] Dado que el navegador permite copiar, cuando pulso «Copiar enlace», entonces aparece una confirmación.
 - [ ] Dado que acabo de copiar el enlace, cuando lo pego en otra aplicación, entonces obtengo la URL pública del repositorio.
 
-**Issue:** #7
+**Issue:** #6
